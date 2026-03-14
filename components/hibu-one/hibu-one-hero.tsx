@@ -67,25 +67,20 @@ export function HibuOneHero({
 
   return (
     <section
-      className="relative w-full overflow-hidden bg-gradient-to-b from-[#e5f8e6] via-[#f0faef] to-white py-12 py-14 sm:py-16 md:py-20 lg:py-24"
+      className="relative w-full overflow-hidden py-14 sm:py-16 md:py-20 lg:py-24"
       aria-labelledby="hero-heading"
     >
-<<<<<<< HEAD
       {/* Soft green gradient background */}
       <div className="absolute inset-0 bg-gradient-to-b from-green-50 via-green-25 to-white dark:from-green-950/30 dark:via-green-900/20 dark:to-background" />
 
       <div className="container mx-auto px-4 sm:px-6 relative z-10 flex flex-col items-center text-center space-y-8 md:space-y-10 lg:space-y-12">
-=======
-      <div className="absolute inset-0 bg-gradient-to-b from-green-50 via-green-25 to-white opacity-30" />
-      <div className="container mx-auto flex w-full max-w-7xl flex-col items-center space-y-8 space-y-10 px-4 text-center sm:px-6 md:space-y-10 md:space-y-12 lg:space-y-12">
->>>>>>> eaa2cd52faba3e947e6eda50b8b9bdd3f8dd2203
         {/* Single-column centered layout */}
         <div className="w-full max-w-4xl space-y-6 lg:space-y-8">
 
             {/* Main heading - h1 for proper hierarchy */}
             <motion.h1
               id="hero-heading"
-              className="text-4xl text-5xl font-display font-bold leading-tight tracking-tight text-[#241236] text-balance sm:text-5xl sm:text-6xl md:text-6xl lg:text-7xl"
+              className="text-5xl font-display font-bold leading-tight tracking-tight text-[#241236] text-balance sm:text-6xl md:text-6xl lg:text-7xl"
               initial={prefersReducedMotion ? {} : { opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{
@@ -99,7 +94,7 @@ export function HibuOneHero({
 
             {/* Description - supports rich text (React.ReactNode) */}
             <motion.div
-              className="mx-auto max-w-3xl text-lg leading-relaxed text-[#32254a] sm:text-xl md:text-2xl md:text-xl"
+              className="mx-auto max-w-3xl text-lg leading-relaxed text-[#32254a] sm:text-xl md:text-2xl"
               initial={prefersReducedMotion ? {} : { opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{
@@ -139,7 +134,7 @@ export function HibuOneHero({
               tagline={mediaCard.tagline}
               watchCTA={mediaCard.watchCTA}
               mockups={mediaCard.mockups}
-              className="mx-auto mt-6 mt-8 w-full max-w-4xl max-w-5xl md:mt-10 md:mt-12"
+              className="mx-auto mt-8 w-full max-w-5xl md:mt-12"
             />
           )}
         </div>
